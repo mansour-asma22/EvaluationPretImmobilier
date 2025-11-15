@@ -1,0 +1,7 @@
+Identifiant du Client :1
+Nom du Client : Jean Dupont
+Adresse : 123 Rue de Paris
+Montant du Pret Demande : 200000 EUR
+Description de la Propriete : Appartement avec balcon
+Revenu Mensuel : 5000 EUR
+Depenses Mensuelles : 2500 EUR
